@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @jcmagnan
+- 👋 Hi, I’m @Camille
 - 👀 I’m interested in Cloud, AIs and such
 - 🌱 I’m currently learning to build a website
 - 💞️ I’m looking to collaborate on nothing
